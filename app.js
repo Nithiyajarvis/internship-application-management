@@ -172,7 +172,7 @@
     status.textContent = "Submitting application...";
 
     try {
-      const response = await fetch("https://internship-rest-api-kbzf.onrender.com/api/applications", {
+     const response = await fetch("https://internship-rest-api-1.onrender.com/api/applications", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
